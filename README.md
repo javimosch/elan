@@ -14,3 +14,7 @@ This is not open source, and the source is not published.
 
 **Commercial use needs a licence.** That includes using elan on a commercial project, and making animations for
 one with it. To buy, write to **javi@intrane.fr**. Price on request.
+
+**Disclaimer.** The licence, free or bought, covers elan only. Its dependencies and the models it runs have
+their own licences, which you must comply with and which may require a separate licence for your use. The
+software comes as is, without warranty.
