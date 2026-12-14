@@ -1,0 +1,10 @@
+elan's licence (LICENSE) covers elan only. Everything below has its own licence, which you must comply with.
+Some uses may need a licence from the dependency's owner; buying a commercial licence for elan does not include it.
+
+- ONNX Runtime (MIT), included in lib/: see licences/.
+- MotionBricks SOMA ONNX model: not included, you download it. Licensed by NVIDIA Corporation under the NVIDIA
+  Open Model Agreement.
+- bin/elan contains joint rotation frames from MotionBricks (tools/onnx/assets/soma_model_rig.npz),
+  Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES, under CC-BY-4.0
+  (https://creativecommons.org/licenses/by/4.0/), changed by rotating them to another facing.
+- ffmpeg and MediaPipe with its pose model: not included.
