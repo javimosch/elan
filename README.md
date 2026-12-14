@@ -3,7 +3,7 @@
 Animation clips from poses, built for coding agents: your agent writes poses, `elan` generates the motion on a
 CPU, checks it in numbers and exports a GLB, or puts it on your own rigged character.
 
-**Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr** ([intrane.fr](https://intrane.fr))
+**Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr** ([Machin Technologies](https://machin-technologies.intrane.fr))
 
 **Status:** experimental. There is no release to download yet.
 
