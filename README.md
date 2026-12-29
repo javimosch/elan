@@ -50,7 +50,7 @@ install yourself: `ELAN_MP_PYLIB`, `ELAN_MP_MODEL`.
 This is not open source, and the source is not published.
 
 **Commercial use needs a licence.** That includes using elan on a commercial project, and making animations for
-one with it. To buy, write to **javi@intrane.fr**. Price on request.
+one with it. To buy, pay 99 EUR once for a business of up to 10 people, covering all the Machin Technologies commercial tools: [price and licence terms](https://machin-technologies.intrane.fr/#terms). Larger companies: **javi@intrane.fr**.
 
 **Disclaimer.** The licence, free or bought, covers elan only. Its dependencies and the models it runs have
 their own licences, which you must comply with and which may require a separate licence for your use. See
