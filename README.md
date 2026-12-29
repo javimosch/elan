@@ -11,7 +11,7 @@ CPU, checks it in numbers and exports a GLB, or puts it on your own rigged chara
 
 Needs `libgomp1`, `ffmpeg`, and `git` with `git-lfs` for the model.
 
-    N=elan-0.1.0-linux-x86_64; B=https://github.com/javimosch/elan/releases/download/v0.1.0
+    N=elan-0.2.0-linux-x86_64; B=https://github.com/javimosch/elan/releases/download/v0.2.0
     curl -fsSLO $B/$N.tar.gz -O $B/$N.tar.gz.sha256
     sha256sum -c $N.tar.gz.sha256 && tar xzf $N.tar.gz && cd $N
 
@@ -28,8 +28,21 @@ inside the `elan` folder:
     bin/elan retarget kick hero.glb -o hero_kick        # on your own rigged character
     bin/elan contacts kick && bin/elan plant kick       # hold sliding feet
 
+Judging and reusing motion (no model needed for these):
+
+    bin/elan review kick                                # sheets, graphs and findings; exit 70 means it fails
+    bin/elan blend stand wave_in stand -o hello         # pose to pose, deterministic
+    bin/elan kimodo-ingest clip.npz -o take             # bring in a Kimodo (SOMA77) clip; you generate it, under NVIDIA's terms
+    bin/elan export-bvh take                            # hand it to another tool
+
+`bin/elan help-json` lists every command (BVH mocap ingest, motion matching, arm styling, motion metadata and more).
+
 `bin/` can be linked onto your `PATH`. `tools/video_marks.py` (video to marks) needs MediaPipe, which you
 install yourself: `ELAN_MP_PYLIB`, `ELAN_MP_MODEL`.
+
+## Update
+
+`elan update --check` asks GitHub for the latest release and exits 5 with its download address if it is newer than this one. elan is a tarball (the binary, ONNX Runtime, poses), so it does not replace itself: download the new tarball, check its `.sha256`, and unpack it over the old folder. `ELAN_SERVER` points the check at another URL.
 
 ## Licence
 
