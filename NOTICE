@@ -8,3 +8,5 @@ Some uses may need a licence from the dependency's owner; buying a commercial li
   Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES, under CC-BY-4.0
   (https://creativecommons.org/licenses/by/4.0/), changed by rotating them to another facing.
 - ffmpeg and MediaPipe with its pose model: not included.
+- Gait and motion norms in bin/elan (review) and in the guide's numbers were in part measured on The 100STYLE Dataset,
+  Ian Mason, CC BY 4.0 (https://zenodo.org/records/8127870). No motion data is included.
